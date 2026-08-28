@@ -1,50 +1,49 @@
 # Hi, I'm Chris 👋
 
-**AI Product Manager building intelligent developer experiences.**
-Shipping AI-powered platform, API, and analytics products.
+I build AI products and prototypes focused on making complex workflows simpler, faster, and more intelligent.
 
-I'm a Product Manager and former Software Developer focused on building technical products that make complex technology easier to adopt and use.
+My background is in both product management and software development, so I like getting hands-on: experimenting with LLMs, agents, APIs, evals, and AI-powered workflows while thinking deeply about the product decisions that turn AI capabilities into useful, trustworthy experiences.
 
-My background spans **AI products, developer experience, APIs, analytics, identity, and enterprise platforms** — working at the intersection of customers, engineering, and go-to-market teams.
+I'm using this GitHub to build and share practical AI projects — from agents and RAG applications to evaluation systems and AI-powered developer tools.
 
-## 🤖 What I'm focused on
+## What I work on
 
-* AI-native product experiences
-* LLM applications & agents
-* AI evaluation and experimentation
-* Developer tools & APIs
-* Developer experience
-* Analytics & observability
-* Turning emerging AI capabilities into useful products
+* **AI Agents:** tool-using agents, multi-step workflows, and agentic product experiences
+* **LLM Applications:** building practical products and prototypes around foundation models
+* **RAG & Knowledge Systems:** grounding AI applications in external and proprietary data
+* **AI Evals:** measuring quality, reliability, and product performance
+* **Developer Experience:** APIs, integrations, tooling, and AI-assisted developer workflows
+* **AI Product Prototyping:** taking ideas from product hypothesis → working prototype → evaluation
 
-## 🛠️ Product + Technical Background
+## About Me
 
-**Product:** Product Strategy · Customer Discovery · Roadmapping · GTM · Experimentation · KPI Design · Developer Experience
+* 🤖 Product Manager working across AI-powered products, developer platforms, APIs, analytics, and enterprise software.
 
-**AI:** LLMs · Agents · Evals · Prompt Design · AI Prototyping
+* 🧠 Worked on AI-powered **eKYC and eKYB products at Incode**, partnering with AI/ML and Engineering teams on identity verification experiences used by enterprise customers.
 
-**Technical:** APIs · Python · Git · GitHub · Analytics · Observability
+* 🛠️ Owned **Developer Experience and Analytics platforms**, including the APIs and integration experiences developers used to integrate AI-powered identity capabilities.
 
-**Tools:** Cursor · Claude · ChatGPT · Gemini · Copilot · Lovable · Looker · Tableau · Jira · Linear · Notion
+* 🌐 Currently work with enterprise data integration and automation products at **Esri**, including FME and its growing AI-powered capabilities.
 
-## 🧪 What I'm building
+* 💻 Former **Software Developer**, giving me a hands-on technical foundation across APIs, Python, integrations, and developer tooling.
 
-I'm using this GitHub to explore how AI products actually work — not just from the product layer, but by building with the technology.
+* 📈 Shipped products and platform capabilities that contributed to **$8M+ in new enterprise revenue**, increased product adoption, and shortened enterprise sales cycles.
 
-Current areas of experimentation include:
+## What I'm Building
 
-* Agentic workflows
-* LLM evaluation systems
+I'm currently building hands-on projects around:
+
+* AI agents and tool use
+* RAG applications
+* LLM evaluation
 * AI-powered developer tools
-* Retrieval and knowledge systems
-* Human-in-the-loop AI experiences
-* AI product prototypes
+* Human-in-the-loop AI workflows
+* Agent and LLM product experimentation
 
-## 💡 How I think about AI products
+The goal isn't just to build demos — it's to explore the product questions behind them: **What should the AI do? How do we measure whether it's good? Where should humans stay in control? And how do we turn a prototype into something users can trust?**
 
-The interesting challenge isn't simply adding an LLM to an existing workflow.
+🌱 Building AI products, agents, developer tools, or LLM applications? I'd love to connect.
 
-It's designing products where **AI creates a meaningfully better user experience** while remaining reliable, measurable, and understandable.
 
 I'm particularly interested in the product questions around:
 
